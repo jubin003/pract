@@ -7,5 +7,7 @@ Things I am learning:
 - Branching
 - Merging
 - Solving merge conflicts
+- test
 
 Today's goal: practice and have fun!
+
