@@ -6,6 +6,7 @@ This is a simple text file anil.
 Things I am learning:
 - Git basics
 - Branching
+- eating time
 - Merging
 - Solving merge conflicts
 
