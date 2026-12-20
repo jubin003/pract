@@ -1,4 +1,4 @@
-Welcome to My Practice File Kipa and Shovit
+Welcome to My Practice File 
 ---------------------------
 This is a simple text file.
 
