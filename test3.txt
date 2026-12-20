@@ -1,0 +1,11 @@
+Welcome to My Practice File
+---------------------------
+This is a simple text file.
+
+Things I am learning:
+- Git basics
+- Branching__
+- Merging
+- Solving merge conflicts
+
+Today's goal: practice and have fun!
