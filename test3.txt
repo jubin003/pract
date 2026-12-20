@@ -4,7 +4,7 @@ This is a simple text file.
 
 Things I am learning:
 - Git basics
-- Branching
+- Branching__
 - Merging
 - Solving merge conflicts
 
